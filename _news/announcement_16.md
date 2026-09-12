@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[Conference] I was invited to give a keynote lecture on sustainable composites at SEAJCCM-2026 in Tokyo, JP.
+[Conference] I was invited to give a keynote lecture on sustainable composites, and Ms. Itak (Waseda) presented our work on thermally conductive composites at SEAJCCM-2026 in Tokyo, JP.
